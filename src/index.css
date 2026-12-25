@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@property --a { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+
+:root, [data-theme='dark'] {
+  --bg: 5 7 8; --card: 11 17 18; --surface: 20 27 29; --fg: 245 247 247; --muted: 154 167 168;
+  --brand: 0 240 120; --line: 255 255 255;
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  --bg: 244 247 246; --card: 255 255 255; --surface: 230 237 236; --fg: 8 14 15; --muted: 74 89 90;
+  --brand: 0 128 64; --line: 0 0 0;
+  color-scheme: light;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-fg antialiased; line-height: 1.65; overflow-x: hidden; }
+  h1, h2, h3, h4 { @apply font-display; letter-spacing: -0.02em; }
+  section[id] { scroll-margin-top: 76px; }
+  :focus-visible { outline: 2px solid #FF8A3D; outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: rgba(0, 240, 120, 0.3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-[min(1180px,100%-2.5rem)]; }
+  .section-pad { @apply py-24 md:py-32; }
+  .line-border { border: 1px solid rgb(var(--line) / 0.09); }
+
+  /* Green → orange hover button */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-[0.95rem] font-semibold transition duration-300 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    color: #031109;
+    background: linear-gradient(100deg, #00F078 0%, #39FF88 35%, #FF8A3D 65%, #FF6B35 100%);
+    background-size: 260% 100%; background-position: 0 0;
+    box-shadow: 0 0 24px rgba(0, 240, 120, 0.28);
+    transition: background-position 0.55s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.45s, transform 0.25s;
+  }
+  .btn-primary:hover:not(:disabled) { background-position: 100% 0; box-shadow: 0 0 30px rgba(255, 107, 53, 0.45); transform: translateY(-1px); }
+  .btn-ghost { @apply text-fg; border: 1px solid rgba(0, 240, 120, 0.45); }
+  .btn-ghost:hover { border-color: #FF6B35; color: #FF8A3D; box-shadow: 0 0 22px rgba(255, 107, 53, 0.25); }
+
+  /* Dual-colour animated border */
+  .dual-border { position: relative; isolation: isolate; }
+  .dual-border::before {
+    content: ''; position: absolute; inset: 0; padding: 1px; border-radius: inherit; z-index: -1; pointer-events: none;
+    background: conic-gradient(from var(--a), rgba(0,240,120,.12) 0deg, #00F078 70deg, rgba(0,240,120,.12) 140deg, rgba(255,107,53,.12) 200deg, #FF6B35 250deg, rgba(255,107,53,.12) 310deg, rgba(0,240,120,.12) 360deg);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    animation: spin-a 9s linear infinite; opacity: 0.7; transition: opacity 0.4s;
+  }
+  .dual-border:hover::before { opacity: 1; animation-duration: 3.5s; }
+
+  .chip { @apply inline-flex items-center rounded-full bg-surface px-3 py-1 text-xs font-medium text-muted; border: 1px solid rgb(var(--line) / 0.08); }
+  .chip-active { color: #031109; background: #00F078; border-color: transparent; }
+  .input {
+    @apply w-full rounded-xl bg-surface px-4 py-3 text-fg outline-none transition placeholder:text-muted/70;
+    border: 1px solid rgb(var(--line) / 0.12);
+  }
+  .input:focus { border-color: #00F078; box-shadow: 0 0 0 3px rgba(0, 240, 120, 0.16); }
+  .input[aria-invalid='true'] { border-color: #FF6B35; }
+}
+
+@keyframes spin-a { to { --a: 360deg; } }
+@keyframes orbit { to { transform: rotate(360deg); } }
+@keyframes load-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+html.custom-cursor, html.custom-cursor a, html.custom-cursor button, html.custom-cursor summary, html.custom-cursor [role='button'] { cursor: none; }
+html.custom-cursor input, html.custom-cursor textarea, html.custom-cursor select { cursor: text; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
