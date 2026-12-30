@@ -54,7 +54,7 @@ export function Contact() {
           <Reveal>
             <ul className="grid gap-5">
               <li className="flex items-center gap-4"><span className="grid h-12 w-12 place-items-center rounded-xl bg-surface text-brand"><Mail size={20} /></span>
-                <a href={`mailto:${site.email}`} className="hover:text-ember-soft">{site.email}</a></li>
+                <a href={`mailto: 'fentrixtechnologies@gmail.com'`} className="hover:text-ember-soft">{site.email}</a></li>
               {site.address && <li className="flex items-center gap-4"><span className="grid h-12 w-12 place-items-center rounded-xl bg-surface text-brand"><MapPin size={20} /></span>{site.address}</li>}
             </ul>
           </Reveal>

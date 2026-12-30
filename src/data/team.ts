@@ -303,17 +303,17 @@ export const teamMembers: TeamMember[] = [
 
 
    // 03 — Web Development Manager
-  {
-    id: 'm7',
-    name: 'Name Placeholder',
-    designation: 'Web Development Manager',
-    department: 'Web Development',
-    bio: 'Coordinates web development teams, manages application development projects, monitors delivery schedules and supports frontend and backend engineering collaboration.',
-    photo: '/images/team/manager-web-development.jpeg',
-    linkedin: '',
-    github: '',
-    category: 'manager',
-   },
+  // {
+  //   id: 'm7',
+  //   name: 'Name Placeholder',
+  //   designation: 'Web Development Manager',
+  //   department: 'Web Development',
+  //   bio: 'Coordinates web development teams, manages application development projects, monitors delivery schedules and supports frontend and backend engineering collaboration.',
+  //   photo: '/images/team/manager-web-development.jpeg',
+  //   linkedin: '',
+  //   github: '',
+  //   category: 'manager',
+  //  },
 
 
   // 05 — Cloud & DevOps Manager
@@ -331,17 +331,17 @@ export const teamMembers: TeamMember[] = [
   // },
 
   // 06 — UI/UX Design Manager
-  {
-    id: 'm6',
-    name: 'Name Placeholder',
-    designation: 'UI/UX Design Manager',
-    department: 'UI/UX Design',
-    bio: 'Manages design teams, coordinates user experience projects, oversees design systems and ensures consistency across digital products.',
-    photo: '/images/team/manager-uiux.jpeg',
-    linkedin: '',
-    github: '',
-    category: 'manager',
-   },
+  // {
+  //   id: 'm6',
+  //   name: 'Name Placeholder',
+  //   designation: 'UI/UX Design Manager',
+  //   department: 'UI/UX Design',
+  //   bio: 'Manages design teams, coordinates user experience projects, oversees design systems and ensures consistency across digital products.',
+  //   photo: '/images/team/manager-uiux.jpeg',
+  //   linkedin: '',
+  //   github: '',
+  //   category: 'manager',
+  //  },
 
  
 
@@ -371,24 +371,95 @@ export const teamMembers: TeamMember[] = [
 
 
     // F. AI Team Members
-  m('a1', 'ai', 'AI Engineer', 'Artificial Intelligence', 9),
-  m('a2', 'ai', 'Machine Learning Engineer', 'AI & Machine Learning', 10),
-  m('a3', 'ai', 'NLP Engineer', 'Natural Language Processing', 11),
+{
+  id: 'a1',
+  name: 'Saifa Mehraj',
+  designation: 'Team Member',
+  department: 'Artificial Intelligence',
+  bio: 'A member of the AI team at Fentrix Technologies, contributing to artificial intelligence, machine learning and intelligent technology solutions.',
+  photo: '/images/team/ai-member1.jpeg',
+  linkedin: 'PASTE_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'ai',
+}, 
+ {
+  id: 'a2',
+  name: 'Huzaima Amjad',
+  designation: 'Team Member',
+  department: 'Artificial Intelligence',
+  bio: 'A member of the AI team at Fentrix Technologies, contributing to artificial intelligence, machine learning and intelligent technology solutions.',
+  photo: '/images/team/ai-member2.jpeg',
+  linkedin: 'PASTE_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'ai',
+},
+//  m('a3', 'ai', 'NLP Engineer', 'Natural Language Processing', 11),
 
   // G. Web Development Members
-  m('w1', 'web', 'Frontend Developer', 'Web Development', 12),
-  m('w2', 'web', 'Backend Developer', 'Web Development', 1),
-  m('w3', 'web', 'Full-Stack Developer', 'Web Development', 2),
+  {
+  id: 'w1',
+  name: 'Shamain Safder',
+  designation: 'Full-Stack Developer',
+  department: 'Web Development',
+  bio: 'Shamain Safder is a member of the Web Development team at Fentrix Technologies, contributing to frontend development and modern web experiences.',
+  photo: '/images/team/shamain-safder.jpeg',
+  linkedin: 'PASTE_SHAMAIN_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'web',
+},
+ 
+   {
+  id: 'w2',
+  name: 'Irshad Hussain',
+  designation: 'App Developer',
+  department: 'Web Development',
+  bio: 'Irshad Hussain is a member of the Web Development team at Fentrix Technologies, contributing to frontend development and modern web experiences.',
+  photo: '/images/team/w-developer2.jpeg',
+  linkedin: 'PASTE_SHAMAIN_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'web',
+},
+//  m('w3', 'web', 'Full-Stack Developer', 'Web Development', 2),
 
   // H. Cybersecurity Members
-  m('cy1', 'cybersecurity', 'Security Engineer', 'Cybersecurity', 3),
-  m('cy2', 'cybersecurity', 'Penetration Tester', 'Cybersecurity', 4),
-  m('cy3', 'cybersecurity', 'Security Analyst', 'Cybersecurity', 5),
+{
+  id: 'cy1',
+  name: 'Muhammad Sohaib ',
+  designation: 'Team Member',
+  department: 'Cybersecurity',
+  bio: 'A member of the Cybersecurity team at Fentrix Technologies, contributing to security assessments, vulnerability analysis and secure technology solutions.',
+  photo: '/images/team/cybersecurity-member1.jpeg',
+  linkedin: 'PASTE_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'cybersecurity',
+},  
+  {
+  id: 'cy2',
+  name: 'Saud Hanif ',
+  designation: 'Team Member',
+  department: 'Cybersecurity',
+  bio: 'A member of the Cybersecurity team at Fentrix Technologies, contributing to security assessments, vulnerability analysis and secure technology solutions.',
+  photo: '/images/team/cybersecurity-member2.jpeg',
+  linkedin: 'PASTE_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'cybersecurity',
+},  
+  // m('cy3', 'cybersecurity', 'Security Analyst', 'Cybersecurity', 5),
 
   // I. UI/UX Members
-  m('u1', 'uiux', 'UI/UX Designer', 'UI/UX Design', 6),
-  m('u2', 'uiux', 'Product Designer', 'UI/UX Design', 7),
-  m('u3', 'uiux', 'UX Researcher', 'UI/UX Design', 8),
+  {
+  id: 'u1',
+  name: 'Ali Ahmed',
+  designation: 'UI/UX Designer',
+  department: 'UI/UX Design',
+  bio: 'A member of the UI/UX Design team at Fentrix Technologies, contributing to user research, wireframing, prototyping and creating intuitive digital experiences.',
+  photo: '/images/team/uiux-member.jpeg',
+  linkedin: 'PASTE_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'uiux',
+},
+  // m('u2', 'uiux', 'Product Designer', 'UI/UX Design', 7),
+  // m('u3', 'uiux', 'UX Researcher', 'UI/UX Design', 8),
 
   // // J. Software Engineering Members
   // m('s1', 'software', 'Software Engineer', 'Software Engineering', 9),

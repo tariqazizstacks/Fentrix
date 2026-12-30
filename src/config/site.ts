@@ -7,7 +7,7 @@ export const site = {
   description:
     'Fentrix Technologies builds AI, software, cybersecurity, data and cloud systems for organisations that need dependable engineering.',
   url: (env.VITE_SITE_URL || 'https://your-domain.com').replace(/\/$/, ''),
-  email: env.VITE_CONTACT_EMAIL || 'hello@your-domain.com',
+  email: env.VITE_CONTACT_EMAIL || 'email: fentrixtechnologies@gmail.com',
   careersEmail: env.VITE_CAREERS_EMAIL || 'careers@your-domain.com',
   /** JSON POST endpoint for the contact form. Empty = form falls back to the visitor's email app. */
   formEndpoint: env.VITE_FORM_ENDPOINT || '',
@@ -15,10 +15,11 @@ export const site = {
   address: '',
   legalUpdated: '3 December 2026',
   socials: {
-    linkedin: env.VITE_LINKEDIN_URL || '',
-    github: env.VITE_GITHUB_URL || '',
-    x: env.VITE_X_URL || '',
-  },
+  linkedin: 'https://www.linkedin.com/company/fentrix/',
+  github: 'YOUR_EXISTING_GITHUB_LINK',
+  x: 'YOUR_EXISTING_X_LINK',
+},
+  
 }
 
 export interface NavItem {
