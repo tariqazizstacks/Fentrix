@@ -73,8 +73,14 @@ function Scene({ reduce }: { reduce: boolean }) {
 export default function HeroScene() {
   const reduce = !!useReducedMotion()
   return (
-    <Canvas dpr={[1, 1.75]} camera={{ position: [0, 0, 7], fov: 40 }} gl={{ antialias: true, alpha: true }} aria-hidden>
-      <Scene reduce={reduce} />
+    <Canvas
+  dpr={[1, 1.75]}
+  camera={{ position: [0, 0, 7], fov: 40 }}
+  gl={{ antialias: true, alpha: true }}
+  aria-hidden
+  style={{ pointerEvents: 'none' }}
+>
+    <Scene reduce={reduce} />
     </Canvas>
   )
 }
