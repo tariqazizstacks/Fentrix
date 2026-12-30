@@ -114,14 +114,16 @@ export function Navbar() {
       {/* Mobile navigation — no animation */}
       {open && (
         <div
-          id="mobile-menu"
-          className="fixed inset-x-0 bottom-0 z-[101] overflow-y-auto bg-bg"
-          style={{
-            top: 'calc(68px + env(safe-area-inset-top, 0px))',
-            overscrollBehavior: 'contain',
-            WebkitOverflowScrolling: 'touch',
-          }}
-        >
+  id="mobile-menu"
+  className="fixed inset-x-0 z-[101] overflow-y-auto bg-bg"
+  style={{
+    top: '68px',
+    height: 'calc(100dvh - 68px)',
+    minHeight: '300px',
+    overscrollBehavior: 'contain',
+    WebkitOverflowScrolling: 'touch',
+  }}
+>
           <nav aria-label="Mobile navigation">
             <ul className="container-x grid gap-1 py-6">
               {navItems.map((n) => (
