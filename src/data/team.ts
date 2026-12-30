@@ -419,7 +419,18 @@ export const teamMembers: TeamMember[] = [
   github: '',
   category: 'web',
 },
-//  m('w3', 'web', 'Full-Stack Developer', 'Web Development', 2),
+  {
+  id: 'w3',
+  name: 'Shahroz Ali',
+  designation: 'Front End Developer',
+  department: 'Web Development',
+  bio: 'Irshad Hussain is a member of the Web Development team at Fentrix Technologies, contributing to frontend development and modern web experiences.',
+  photo: '/images/team/w-developer3.jpeg',
+  linkedin: 'PASTE_SHAMAIN_LINKEDIN_URL_HERE',
+  github: '',
+  category: 'web',
+},
+
 
   // H. Cybersecurity Members
 {
