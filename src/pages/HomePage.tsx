@@ -18,7 +18,7 @@ export default function HomePage() {
     <>
       <Seo title={`${site.name} | AI, Software, Security and Cloud Engineering`} description={site.description} path="/" />
       <Hero /><About /><MissionVision /><Services /><Technologies /><Projects />
-      <Founder /><Leadership /><Members /><Careers /><Contact /><Faq />
+      <Founder /> <Leadership /> <Members /> <Careers /> <Contact /><Faq />
     </>
   )
 }
